@@ -1,0 +1,14 @@
+
+fastapi==0.115.5
+uvicorn==0.32.0
+pydantic==2.9.2
+python-dotenv==1.0.1
+sqlalchemy==2.0.36
+alembic==1.13.2
+langchain==0.3.12
+langchain-core==0.3.28
+langgraph==0.2.55
+langchain-openai==0.2.14
+requests==2.32.3
+pytest==8.2.1
+python-multipart==0.0.18

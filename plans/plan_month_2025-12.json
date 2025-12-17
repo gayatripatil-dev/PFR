@@ -1,0 +1,25 @@
+{
+  "income": 150000.0,
+  "expenses": [
+    {
+      "category": "expense",
+      "subcategory": "housing",
+      "amount": 45000.0,
+      "note": null
+    },
+    {
+      "category": "expense",
+      "subcategory": "food",
+      "amount": 22000.0,
+      "note": null
+    }
+  ],
+  "savings": 0.0,
+  "debts": 30000.0,
+  "investments": 50000.0,
+  "currency": "INR",
+  "scope": {
+    "granularity": "month",
+    "period": "2025-12"
+  }
+}
